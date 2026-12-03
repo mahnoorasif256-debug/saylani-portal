@@ -1,0 +1,16 @@
+{
+  "command": "dev",
+  "root": "C:/Users/user/Desktop/saylani-mass-it-hub-1/frontend",
+  "configFile": null,
+  "mode": "development",
+  "pid": 3932,
+  "startTime": "win32:639319008917580003",
+  "urls": {
+    "local": [
+      "http://localhost:3000/"
+    ],
+    "network": [
+      "http://192.168.1.8:3000/"
+    ]
+  }
+}
