@@ -1,20 +1,14 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Saylani Mass IT Hub — Campus Portal
 
-# Run and deploy your AI Studio app
+A full-stack campus management portal built with the MERN stack and Socket.io.
 
-This contains everything you need to run your app locally.
+## Features
+- **Authentication & Roles:** Role-based access for Students, Staff, and Admin
+- **Lost & Found:** Report lost or found items with automatic keyword matching
+- **Complaints System:** Submit and track campus complaints with status updates
+- **Volunteers:** Campus volunteer registration and management
+- **Campus Chat & Notifications:** Real-time campus communication and portal alerts
 
-View your app in AI Studio: https://ai.studio/apps/2cb85e59-165b-400c-91eb-45bf8b5755f1
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Tech Stack
+- **Frontend:** React, Vite, Tailwind CSS
+- **Backend:** Node.js, Express.js, MongoDB, Mongoose, Socket.io
